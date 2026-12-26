@@ -1,87 +1,82 @@
-# Codicology Sheet Labels
+# Cod Sheet Labels Part
+
+Manuscript's sheet labels and quires part.
 
 🔑 `it.vedph.codicology.sheet-labels`
 
-This part allows you to edit data about labels (numbering, catchwords and signatures) attached to manuscript sheets and their relationship with quires. This is a higher-abstraction level part deduced from refactoring parts initially designed as independent, but semantically and pragmatically connected.
+- `rows`\* (🧱 [`CodSheetRow[]`](cod-sheet-row.md)): the rows.
+- `endleaves` (🧱 [`CodEndleaf[]`](cod-endleaf.md)): data about the endleaves.
+- `quireDescription` (🧱 [`CodQuireDescription`](cod-quire-description.md)): specific data about quires.
+- `nDefinitions` (🧱 [`CodSheetNColumnDefinition[]`](cod-sheet-n-column-definition.md)): the definitions of numbering columns.
+- `cDefinitions` (🧱 [`CodSheetCColumnDefinition[]`](cod-sheet-c-column-definition.md)): the definitions of catchword columns.
+- `sDefinitions` (🧱 [`CodSheetSColumnDefinition[]`](cod-sheet-s-column-definition.md)): the definitions of quire signature columns.
+- `rDefinitions` (🧱 [`CodSheetRColumnDefinition[]`](cod-sheet-r-column-definition.md)): the definitions of quire register signature columns.
+
+## Thesauri
+
+🎭 This editor supports role-dependent thesauri.
+
+- `endleaves.material`: 📚 `cod-endleaf-materials`
+- `endleaves.chronotope.place.tag`: 📚 `chronotope-tags`
+- `endleaves.chronotope.place.assertion.tag`: 📚 `assertion-tags`
+- `endleaves.chronotope.place.assertion.references.type`: 📚 `doc-reference-types`
+- `endleaves.chronotope.place.assertion.references.tag`: 📚 `doc-reference-tags`
+- `endleaves.chronotope.date.tag`: 📚 `chronotope-tags`
+- `endleaves.chronotope.date.assertion.tag`: 📚 `assertion-tags`
+- `endleaves.chronotope.date.assertion.references.type`: 📚 `doc-reference-types`
+- `endleaves.chronotope.date.assertion.references.tag`: 📚 `doc-reference-tags`
+- `quireDescription.features`: 📚 `cod-quire-features`
+- `nDefinitions.system`: 📚 `cod-numbering-systems`
+- `nDefinitions.technique`: 📚 `cod-numbering-techniques`
+- `nDefinitions.position`: 📚 `cod-numbering-positions`
+- `nDefinitions.colors`: 📚 `cod-numbering-colors`
+- `cDefinitions.position`: 📚 `cod-catchwords-positions`
+- `sDefinitions.system`: 📚 `cod-quiresig-systems`
+- `sDefinitions.position`: 📚 `cod-quiresig-positions`
+- `rDefinitions.position`: 📚 `cod-quiresig-positions`
+- `rows.columns.features`: 📚 `cod-labels-col-q-features`
+- `rows.columns.features`: 📚 `cod-labels-col-n-features`
+- `rows.columns.features`: 📚 `cod-labels-col-c-features`
+- `rows.columns.features`: 📚 `cod-labels-col-s-features`
+- `rows.columns.features`: 📚 `cod-labels-col-r-features`
+- `nDefinitions.links.scope`: 📚 `external-id-scopes`
+- `nDefinitions.links.tag`: 📚 `external-id-tags`
+- `nDefinitions.links.assertion.tag`: 📚 `assertion-tags`
+- `nDefinitions.links.assertion.references.type`: 📚 `doc-reference-types`
+- `nDefinitions.links.assertion.references.tag`: 📚 `doc-reference-tags`
+- `cDefinitions.links.scope`: 📚 `external-id-scopes`
+- `cDefinitions.links.tag`: 📚 `external-id-tags`
+- `cDefinitions.links.assertion.tag`: 📚 `assertion-tags`
+- `cDefinitions.links.assertion.references.type`: 📚 `doc-reference-types`
+- `cDefinitions.links.assertion.references.tag`: 📚 `doc-reference-tags`
+- `sDefinitions.links.scope`: 📚 `external-id-scopes`
+- `sDefinitions.links.tag`: 📚 `external-id-tags`
+- `sDefinitions.links.assertion.tag`: 📚 `assertion-tags`
+- `sDefinitions.links.assertion.references.type`: 📚 `doc-reference-types`
+- `sDefinitions.links.assertion.references.tag`: 📚 `doc-reference-tags`
+- `rDefinitions.links.scope`: 📚 `external-id-scopes`
+- `rDefinitions.links.tag`: 📚 `external-id-tags`
+- `rDefinitions.links.assertion.tag`: 📚 `assertion-tags`
+- `rDefinitions.links.assertion.references.type`: 📚 `doc-reference-types`
+- `rDefinitions.links.assertion.references.tag`: 📚 `doc-reference-tags`
+
+The thesaurus for `rows.columns.features` depends on the type of the column: `q`=quires, `n`=numbering, `c`=catchwords, `s`=quire signatures, `r`=quire register signatures.
+
+>⚠️ The editor requests these thesauri, but its UI does not use them yet for `links`: `external-id-scopes`, `external-id-tags`, `assertion-tags`, `doc-reference-types`, `doc-reference-tags`.
+
+## Settings
+
+Optional editor settings, under key `it.vedph.codicology.sheet-labels` (or `it.vedph.codicology.sheet-labels_ROLE` for a part with role `ROLE`):
+
+- `lookupProviderOptions`: options for the lookup providers.
+
+## Table
 
 The model focuses on the sequence of _physical sheets_ in the current arrangement of the manuscript (i.e. `1r`, `1v`, `2r`, `2v`, etc.). In relation with this sequence, quires describe sheets "grouping", while all the other properties describe labels on some sheets, usually following a pattern.
 
 So, we can first imagine a bidimensional **table**, having 2 **rows** per _physical page_ (each page being a recto/verso of a physical sheet) in the current manuscript, and thus being uniformly labelled like `1r`, `1v`, `2r`, `2v`, etc.
 
 Each of these rows has a number of **columns** equal to all the labels we want to attach to the sheets, plus a fixed column to describe how sheets are related to _quires_. So, at a minimum we have a single column for quires. Usually anyway several other columns get added for numbering systems, catchwords, quire signatures, and quire register signatures.
-
-- rows (`CodSheetRow[]`):
-  - id\* (`string`): the physical sheet ID, equal to the physical sheet [CodLocation](cod-location.md) string value (`1r`, `1v`, `2r`, `2v`... etc).
-  - columns (`CodSheetColumn[]`):
-    - id\* (`string`): assigned according to a convention (see below).
-    - value (`string`): the cell's value.
-    - note (`string`)
-- endleaves (`CodEndleaf[]`):
-  - location\* (`string`): the endleaf location. This links these data to the endleaf row's ID in the table.
-  - material\* (`string`) 📚 `cod-endleaf-materials`
-  - chronotope\* (🧱 [AssertedChronotope](https://github.com/vedph/cadmus-bricks/blob/master/docs/asserted-chronotope.md)):
-    - place (🧱 [AssertedPlace](https://github.com/vedph/cadmus-bricks/blob/master/docs/asserted-place.md))
-      - tag (`string` 📚 `chronotope-tags`)
-      - value (`string`)
-      - assertion (🧱 [Assertion](https://github.com/vedph/cadmus-bricks/blob/master/docs/assertion.md)):
-        - tag (`string` 📚 `assertion-tags`)
-        - rank (`short`)
-        - references (🧱 [DocReference[]](https://github.com/vedph/cadmus-bricks/blob/master/docs/doc-reference.md)):
-          - type (`string` 📚 `doc-reference-types`)
-          - tag (`string` 📚 `doc-reference-tags`)
-          - citation (`string`)
-          - note (`string`)
-    - date (🧱 [AssertedDate](https://github.com/vedph/cadmus-bricks/blob/master/docs/asserted-date.md)):
-      - a* (🧱 [Datation](https://github.com/vedph/cadmus-bricks/blob/master/docs/datation.md)):
-        - value* (`int`): the numeric value of the point. Its interpretation depends on other points properties: it may represent a year or a century, or a span between two consecutive Gregorian years.
-        - isCentury (`boolean`): true if value is a century number; false if it's a Gregorian year.
-        - isSpan (`boolean`): true if the value is the first year of a pair of two consecutive years. This is used for calendars which span across two Gregorian years, e.g. 776/5 BC.
-        - month (`short`): the month number (1-12) or 0.
-        - day (`short`): the day number (1-31) or 0.
-        - isApproximate (`boolean`): true if the point is approximate ("about").
-        - isDubious (`boolean`): true if the point is dubious ("perhaphs").
-        - hint (`string`): a short textual hint used to better explain or motivate the datation point.
-      - b (🧱 [Datation](https://github.com/vedph/cadmus-bricks/blob/master/docs/datation.md))
-      - tag (`string`)
-      - assertion (🧱 [Assertion](https://github.com/vedph/cadmus-bricks/blob/master/docs/assertion.md))
-- quireDescription (`CodQuireDescription`): specific data about quires:
-  - features (`string[]` 📚 cod-quire-features)
-  - note (`string`)
-  - scopedNotes (dictionary of notes keyed by the quire ordinal number)
-- nDefinitions (`CodSheetNColumnDefinition[]`): numbering on sheets:
-  - id\* (`string`)
-  - rank (`short`): a generic `rank` property which defines the rank for N definitions of the same type: e.g. the main numbering has rank=1, the second has rank=2, etc. Two numberings might also have the same rank if neither prevails. Also, this has the advantage of allowing several columns for quires, signatures, etc. should this be ever required because of different, conflicting descriptions.
-  - links (`AssertedCompositeId[]`): links to some other entities, e.g. a figurative element for decorated labels.
-  - note (`string`)
-  - isPagination (bool)
-  - isByScribe (bool)
-  - system\* (`string` 📚 `cod-numbering-systems`)
-  - technique\* (`string` 📚 `cod-numbering-techniques`)
-  - position\* (`string` 📚 `cod-numbering-positions`)
-  - colors (`string[]`)
-  - date (`HistoricalDate`)
-  - canonicalRanges (`CodLocationRange[]`)
-- cDefinitions (`CodSheetCColumnDefinition[]`): catchwords on sheets:
-  - id\* (`string`)
-  - rank (short)
-  - links (`AssertedCompositeId[]`): links to some other entities, e.g. a figurative element for decorated labels.
-  - note (`string`)
-  - position\* (`string` 📚 `cod-catchwords-positions`)
-  - isVertical (bool)
-  - decoration (`string`)
-- sDefinitions (`CodSheetSColumnDefinition[]`): quire signatures on sheets:
-  - id\* (`string`)
-  - rank (short)
-  - links (`AssertedCompositeId[]`): links to some other entities, e.g. a figurative element for decorated labels.
-  - note (`string`)
-  - system\* (`string` 📚 `cod-quiresig-systems`)
-  - position\* (`string` 📚 `cod-quiresig-positions`)
-- rDefinitions (`CodSheetRColumnDefinition[]`): quire register signatures:
-  - id\* (`string`)
-  - rank (short)
-  - links (`AssertedCompositeId[]`): links to some other entities, e.g. a figurative element for decorated labels.
-  - note (`string`)
-  - position\* (`string` 📚 `cod-quiresig-positions`)
 
 ## Rows
 
@@ -157,8 +152,6 @@ The formula syntax for batch data entry is:
    - `1x2=q1/4` = generate 16 labels like `1.1/4` for 1r and 1v, `1.2/4` for 2r and 2v, etc. where the initial number followed by dot is the quire ordinal number, while others correspond to N and M.
 
 Also, you can use another syntax to just set the value of an arbitrarily defined set of cells. In this case, you specify any number of physical locations (e.g. `1r`) or location ranges (e.g. `1r-4v`), followed by `:=` and a single value to assign to all the listed cells.
-
----
 
 ## Model History
 
