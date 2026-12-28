@@ -1,0 +1,42 @@
+<Project>
+	<PropertyGroup>
+		<ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+	</PropertyGroup>
+	<ItemGroup>
+		<PackageVersion Include="Cadmus.Codicology.Parts" Version="$(Version)" />
+		<PackageVersion Include="Cadmus.Codicology.Services" Version="$(Version)" />
+		<PackageVersion Include="Cadmus.Seed.Codicology.Parts" Version="$(Version)" />
+
+		<!-- External dependencies for all packages -->
+		<PackageVersion Include="Cadmus.Api.Config" Version="18.2.1" />
+		<PackageVersion Include="Cadmus.Api.Controllers" Version="18.2.1" />
+		<PackageVersion Include="Cadmus.Api.Models" Version="18.2.1" />
+		<PackageVersion Include="Cadmus.Api.Services" Version="18.2.1" />
+		<PackageVersion Include="Cadmus.Codicology.Graph" Version="9.0.5" />
+		<PackageVersion Include="Cadmus.Core" Version="18.2.1" />
+		<PackageVersion Include="Cadmus.Graph" Version="18.2.1" />
+		<PackageVersion Include="Cadmus.Graph.Extras" Version="18.2.1" />
+		<PackageVersion Include="Cadmus.Mat.Bricks" Version="18.2.1" />
+		<PackageVersion Include="Cadmus.Mongo" Version="18.2.1" />
+		<PackageVersion Include="Cadmus.Refs.Bricks" Version="18.2.1" />
+		<PackageVersion Include="Cadmus.Seed" Version="18.2.1" />
+		<PackageVersion Include="coverlet.collector" Version="10.1.1" />
+		<PackageVersion Include="Fusi.Antiquity" Version="8.0.0" />
+		<PackageVersion Include="Fusi.Microsoft.Extensions.Configuration.InMemoryJson" Version="6.0.1" />
+		<PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="11.0.1" />
+		<PackageVersion Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="11.0.1" />
+		<PackageVersion Include="Microsoft.SourceLink.GitHub" PrivateAssets="All" Version="11.0.101" />
+		<PackageVersion Include="Mufi.Api.Controllers" Version="4.0.1" />
+		<PackageVersion Include="Newtonsoft.Json" Version="13.0.4" />
+		<PackageVersion Include="Polly" Version="8.9.1" />
+		<PackageVersion Include="Scalar.AspNetCore" Version="3.6.0" />
+		<PackageVersion Include="Serilog" Version="4.4.2" />
+		<PackageVersion Include="Serilog.AspNetCore" Version="11.0.1" />
+		<PackageVersion Include="Serilog.Exceptions" Version="8.4.0" />
+		<PackageVersion Include="Serilog.Extensions.Hosting" Version="11.0.1" />
+		<PackageVersion Include="Serilog.Sinks.Console" Version="6.1.2" />
+		<PackageVersion Include="Serilog.Sinks.File" Version="8.0.0" />
+		<PackageVersion Include="Serilog.Sinks.MongoDB" Version="8.0.0" />
+		<PackageVersion Include="xunit.v3" Version="4.0.4" />
+	</ItemGroup>
+</Project>

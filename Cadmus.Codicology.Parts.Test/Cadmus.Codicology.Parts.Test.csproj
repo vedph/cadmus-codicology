@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
 		<TargetFramework>net11.0</TargetFramework>
@@ -9,9 +9,9 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Cadmus.Refs.Bricks" Version="18.0.0" />
-		<PackageReference Include="xunit.v3" Version="4.0.3" />
-		<PackageReference Include="coverlet.collector" Version="10.1.0">
+		<PackageReference Include="Cadmus.Refs.Bricks" />
+		<PackageReference Include="xunit.v3" />
+		<PackageReference Include="coverlet.collector">
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 			<PrivateAssets>all</PrivateAssets>
 		</PackageReference>

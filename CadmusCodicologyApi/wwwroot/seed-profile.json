@@ -1,0 +1,3044 @@
+﻿{
+  "facets": [
+    {
+      "id": "manuscript",
+      "label": "manuscript",
+      "description": "Manuscript.",
+      "colorKey": "A4243B",
+      "partDefinitions": [
+        {
+          "typeId": "it.vedph.codicology.shelfmarks",
+          "name": "shelfmarks",
+          "description": "Current and historical shelfmarks.",
+          "colorKey": "AF6455",
+          "groupKey": "general",
+          "sortKey": "01"
+        },
+        {
+          "typeId": "it.vedph.codicology.bindings",
+          "name": "bindings",
+          "description": "Current and historical bindings.",
+          "colorKey": "AF6465",
+          "groupKey": "material",
+          "sortKey": "02"
+        },
+        {
+          "typeId": "it.vedph.codicology.sheet-labels",
+          "name": "sheet labels",
+          "description": "Quires and sheets labels.",
+          "colorKey": "DAA520",
+          "groupKey": "material",
+          "sortKey": "03"
+        },
+        {
+          "typeId": "it.vedph.codicology.material-dsc",
+          "name": "material",
+          "description": "Material description.",
+          "colorKey": "C880C4",
+          "groupKey": "material",
+          "sortKey": "04"
+        },
+        {
+          "typeId": "it.vedph.codicology.watermarks",
+          "name": "watermarks",
+          "description": "Watermarks.",
+          "colorKey": "508B5E",
+          "groupKey": "material",
+          "sortKey": "05"
+        },
+        {
+          "typeId": "it.vedph.codicology.contents",
+          "name": "contents",
+          "description": "Contents: text.",
+          "colorKey": "508B5E",
+          "groupKey": "content",
+          "sortKey": "06"
+        },
+        {
+          "typeId": "it.vedph.codicology.layouts",
+          "name": "layouts",
+          "description": "Text layouts.",
+          "colorKey": "4D5EF7",
+          "groupKey": "content",
+          "sortKey": "07"
+        },
+        {
+          "typeId": "it.vedph.codicology.decorations",
+          "name": "decorations",
+          "description": "Decorations.",
+          "colorKey": "F5C2B1",
+          "groupKey": "content",
+          "sortKey": "08"
+        },
+        {
+          "typeId": "it.vedph.codicology.hands",
+          "name": "hands",
+          "description": "Hands.",
+          "colorKey": "72EAF7",
+          "groupKey": "content",
+          "sortKey": "09"
+        },
+        {
+          "typeId": "it.vedph.codicology.edits",
+          "name": "edits",
+          "description": "Supplementary edits on text.",
+          "colorKey": "E72A8E",
+          "groupKey": "content",
+          "sortKey": "10"
+        },
+        {
+          "typeId": "it.vedph.codicology.location-ranges",
+          "name": "location ranges",
+          "description": "Location ranges.",
+          "colorKey": "E5208E",
+          "groupKey": "miscellaneous",
+          "sortKey": "11"
+        }
+      ]
+    }
+  ],
+  "flags": [
+    {
+      "id": 1,
+      "label": "complete",
+      "description": "The item is complete.",
+      "colorKey": "F0B880"
+    },
+    {
+      "id": 2,
+      "label": "revised",
+      "description": "The item has been revised.",
+      "colorKey": "80F080"
+    }
+  ],
+  "index": {
+    "writer": {
+      "id": "item-index-writer.pgsql"
+    },
+    "reader": {
+      "id": "item-index-reader.pgsql"
+    }
+  },
+  "thesauri": [
+    {
+      "id": "model-types@en",
+      "entries": [
+        {
+          "id": "it.vedph.codicology.bindings",
+          "value": "bindings"
+        },
+        {
+          "id": "it.vedph.codicology.contents",
+          "value": "contents"
+        },
+        {
+          "id": "it.vedph.codicology.decorations",
+          "value": "decorations"
+        },
+        {
+          "id": "it.vedph.codicology.edits",
+          "value": "edits"
+        },
+        {
+          "id": "it.vedph.codicology.hands",
+          "value": "hands"
+        },
+        {
+          "id": "it.vedph.codicology.layouts",
+          "value": "layouts"
+        },
+        {
+          "id": "it.vedph.codicology.location-ranges",
+          "value": "location"
+        },
+        {
+          "id": "it.vedph.codicology.material-dsc",
+          "value": "material"
+        },
+        {
+          "id": "it.vedph.codicology.shelfmarks",
+          "value": "shelfmarks"
+        },
+        {
+          "id": "it.vedph.codicology.sheet-labels",
+          "value": "sheet labels"
+        },
+        {
+          "id": "it.vedph.codicology.watermarks",
+          "value": "watermarks"
+        }
+      ]
+    },
+    {
+      "id": "cod-binding-board-materials@en",
+      "entries": [
+        {
+          "id": "wood",
+          "value": "legno"
+        },
+        {
+          "id": "card",
+          "value": "cartone"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        },
+        {
+          "id": "-",
+          "value": "---"
+        }
+      ]
+    },
+    {
+      "id": "cod-binding-cover-materials@en",
+      "entries": [
+        {
+          "id": "skin",
+          "value": "pelle"
+        },
+        {
+          "id": "tanned-skin",
+          "value": "cuoio"
+        },
+        {
+          "id": "parchment",
+          "value": "membrana"
+        },
+        {
+          "id": "velvet",
+          "value": "velluto"
+        },
+        {
+          "id": "textile",
+          "value": "tessuto"
+        },
+        {
+          "id": "paper",
+          "value": "carta"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        },
+        {
+          "id": "-",
+          "value": "---"
+        }
+      ]
+    },
+    {
+      "id": "cod-binding-tags@en",
+      "entries": [
+        {
+          "id": "current",
+          "value": "attuale"
+        },
+        {
+          "id": "preceding",
+          "value": "precedente"
+        },
+        {
+          "id": "none",
+          "value": "assente"
+        }
+      ]
+    },
+    {
+      "id": "cod-catchwords-positions@en",
+      "entries": [
+        {
+          "id": "mie",
+          "value": "marg.inf.est."
+        },
+        {
+          "id": "mic",
+          "value": "marg.inf.cen."
+        },
+        {
+          "id": "mii",
+          "value": "marg.inf.int"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-content-annotation-features@en",
+      "entries": [
+        {
+          "id": "a",
+          "value": "alpha"
+        },
+        {
+          "id": "b",
+          "value": "beta"
+        }
+      ]
+    },
+    {
+      "id": "cod-content-annotation-languages@en",
+      "targetId": "cod-edit-languages"
+    },
+    {
+      "id": "cod-content-annotation-types@en",
+      "entries": [
+        {
+          "id": "rubric",
+          "value": "rubrica"
+        },
+        {
+          "id": "preface",
+          "value": "prefazione"
+        },
+        {
+          "id": "dedication",
+          "value": "dedica"
+        },
+        {
+          "id": "chapter",
+          "value": "capitolo"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-content-gap-tags@en",
+      "entries": [
+        {
+          "id": "complete",
+          "value": "completa"
+        },
+        {
+          "id": "partial",
+          "value": "parziale"
+        }
+      ]
+    },
+    {
+      "id": "cod-content-gap-types@en",
+      "entries": [
+        {
+          "id": "mat-cutting",
+          "value": "materiale: taglio"
+        },
+        {
+          "id": "mat-burning",
+          "value": "materiale: bruciatura"
+        },
+        {
+          "id": "mat-erasure",
+          "value": "materiale: rasura"
+        },
+        {
+          "id": "mat-loss",
+          "value": "materiale: caduta"
+        },
+        {
+          "id": "mat-trimming",
+          "value": "materiale: rifilatura"
+        },
+        {
+          "id": "mat-worming",
+          "value": "materiale: tarlatura"
+        },
+        {
+          "id": "tx-blank",
+          "value": "trasmissione: spazio"
+        },
+        {
+          "id": "tx-supplied",
+          "value": "trasmissione: supplita"
+        },
+        {
+          "id": "tx-vacat",
+          "value": "trasmissione: vacat/riempitivo"
+        },
+        {
+          "id": "tx-unnotified",
+          "value": "trasmissione: non notificata"
+        },
+        {
+          "id": "tx-notified",
+          "value": "trasmissione: notificata"
+        }
+      ]
+    },
+    {
+      "id": "cod-content-states@en",
+      "entries": [
+        {
+          "id": "headless",
+          "value": "acefalo"
+        },
+        {
+          "id": "crippled",
+          "value": "mutilo"
+        },
+        {
+          "id": "gaps",
+          "value": "lacunoso"
+        },
+        {
+          "id": "interrupted",
+          "value": "interrotto"
+        },
+        {
+          "id": "incomplete",
+          "value": "incompleto"
+        },
+        {
+          "id": "excerpts",
+          "value": "estratti"
+        }
+      ]
+    },
+    {
+      "id": "cod-decoration-artist-types@en",
+      "entries": [
+        {
+          "id": "illuminator",
+          "value": "miniatore"
+        },
+        {
+          "id": "workshop",
+          "value": "bottega"
+        },
+        {
+          "id": "scribe",
+          "value": "copista"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-decoration-element-colors@en",
+      "entries": [
+        {
+          "id": "blue",
+          "value": "blu"
+        },
+        {
+          "id": "red",
+          "value": "rosso"
+        },
+        {
+          "id": "purplered",
+          "value": "porpora"
+        },
+        {
+          "id": "green",
+          "value": "verde"
+        },
+        {
+          "id": "yellow",
+          "value": "giallo"
+        },
+        {
+          "id": "white",
+          "value": "bianco"
+        },
+        {
+          "id": "purple",
+          "value": "viola"
+        },
+        {
+          "id": "lightblue",
+          "value": "turchese"
+        },
+        {
+          "id": "pink",
+          "value": "rosa"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-decoration-element-flags@en",
+      "entries": [
+        {
+          "id": "pag-inc.blank",
+          "value": "spazi bianchi"
+        },
+        {
+          "id": "pag-inc.sketch",
+          "value": "incompiuto"
+        },
+        {
+          "id": "pag-inc.ill",
+          "value": "illustrazione"
+        },
+        {
+          "id": "pag-inc.orn",
+          "value": "ornamentazione"
+        },
+        {
+          "id": "pag-inc.ini",
+          "value": "iniziali"
+        },
+        {
+          "id": "pag-dec.blank",
+          "value": "spazi bianchi"
+        },
+        {
+          "id": "pag-dec.sketch",
+          "value": "incompiuto"
+        },
+        {
+          "id": "pag-dec.ill",
+          "value": "illustrazione"
+        },
+        {
+          "id": "pag-dec.orn",
+          "value": "ornamentazione"
+        },
+        {
+          "id": "pag-dec.ini",
+          "value": "iniziali"
+        },
+        {
+          "id": "ill.blank",
+          "value": "spazio bianco"
+        },
+        {
+          "id": "ill.sketch",
+          "value": "incompiuto"
+        },
+        {
+          "id": "orn.blank",
+          "value": "spazio bianco"
+        },
+        {
+          "id": "orn.sketch",
+          "value": "incompiuto"
+        },
+        {
+          "id": "dia.blank",
+          "value": "spazi bianchi"
+        },
+        {
+          "id": "dia.sketch",
+          "value": "incompiuto"
+        },
+        {
+          "id": "ini-pla.blank",
+          "value": "spazio bianco"
+        },
+        {
+          "id": "ini-pla.sketch",
+          "value": "incompiuto"
+        },
+        {
+          "id": "ini-pla.guide",
+          "value": "lettere guida"
+        },
+        {
+          "id": "ini-wat.blank",
+          "value": "spazio bianco"
+        },
+        {
+          "id": "ini-wat.sketch",
+          "value": "incompiuto"
+        },
+        {
+          "id": "ini-wat.guide",
+          "value": "lettere guida"
+        },
+        {
+          "id": "ini-orn.blank",
+          "value": "spazio bianco"
+        },
+        {
+          "id": "ini-orn.sketch",
+          "value": "incompiuto"
+        },
+        {
+          "id": "ini-orn.guide",
+          "value": "lettere guida"
+        },
+        {
+          "id": "ini-fig.blank",
+          "value": "spazio bianco"
+        },
+        {
+          "id": "ini-fig.sketch",
+          "value": "incompiuto"
+        },
+        {
+          "id": "ini-fig.guide",
+          "value": "lettere guida"
+        },
+        {
+          "id": "ini-his.blank",
+          "value": "spazio bianco"
+        },
+        {
+          "id": "ini-his.sketch",
+          "value": "incompiuto"
+        },
+        {
+          "id": "ini-his.guide",
+          "value": "lettere guida"
+        },
+        {
+          "id": "par.blank",
+          "value": "spazio bianco"
+        },
+        {
+          "id": "par.sketch",
+          "value": "incompiuto"
+        }
+      ]
+    },
+    {
+      "id": "cod-decoration-element-gildings@en",
+      "entries": [
+        {
+          "id": "leaf",
+          "value": "oro in foglia"
+        },
+        {
+          "id": "powder",
+          "value": "oro a conchiglia"
+        },
+        {
+          "id": "other",
+          "value": "altre lamine metall."
+        },
+        {
+          "id": "punch-marks",
+          "value": "punzonature"
+        },
+        {
+          "id": "sgraffito",
+          "value": "incisioni"
+        },
+        {
+          "id": "stippled",
+          "value": "graniture"
+        }
+      ]
+    },
+    {
+      "id": "cod-decoration-element-positions@en",
+      "entries": [
+        {
+          "id": "ill.full-page",
+          "value": "a piena pagina"
+        },
+        {
+          "id": "ill.interpol",
+          "value": "intercalata"
+        },
+        {
+          "id": "ill.intercol",
+          "value": "intercolumnio"
+        },
+        {
+          "id": "ill.margin-e",
+          "value": "margine est."
+        },
+        {
+          "id": "ill.margin-i",
+          "value": "margine int."
+        },
+        {
+          "id": "ill.margin-t",
+          "value": "margine sup."
+        },
+        {
+          "id": "ill.foot",
+          "value": "margine inf."
+        },
+        {
+          "id": "ill.other",
+          "value": "altro"
+        },
+        {
+          "id": "dia.-",
+          "value": ""
+        },
+        {
+          "id": "ini-pla.aligned",
+          "value": "allineata"
+        },
+        {
+          "id": "ini-pla.inside",
+          "value": "annegata"
+        },
+        {
+          "id": "ini-pla.hanging",
+          "value": "sporgente"
+        },
+        {
+          "id": "ini-wat.aligned",
+          "value": "allineata"
+        },
+        {
+          "id": "ini-wat.hanging",
+          "value": "sporgente"
+        },
+        {
+          "id": "ini-wat.inside",
+          "value": "annegata"
+        },
+        {
+          "id": "ini-orn.aligned",
+          "value": "allineata"
+        },
+        {
+          "id": "ini-orn.hanging",
+          "value": "sporgente"
+        },
+        {
+          "id": "ini-orn.inside",
+          "value": "annegata"
+        },
+        {
+          "id": "ini-fig.aligned",
+          "value": "allineata"
+        },
+        {
+          "id": "ini-fig.hanging",
+          "value": "sporgente"
+        },
+        {
+          "id": "ini-fig.inside",
+          "value": "annegata"
+        },
+        {
+          "id": "ini-his.aligned",
+          "value": "allineata"
+        },
+        {
+          "id": "ini-his.hanging",
+          "value": "sporgente"
+        },
+        {
+          "id": "ini-his.inside",
+          "value": "annegata"
+        },
+        {
+          "id": "orn.-",
+          "value": ""
+        },
+        {
+          "id": "par.-",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "cod-decoration-element-techniques@en",
+      "entries": [
+        {
+          "id": "watercolor",
+          "value": "acquerello"
+        },
+        {
+          "id": "gouache",
+          "value": "tempera"
+        },
+        {
+          "id": "ink",
+          "value": "inchiostro"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-decoration-element-tools@en",
+      "entries": [
+        {
+          "id": "pen",
+          "value": "penna"
+        },
+        {
+          "id": "brush",
+          "value": "pennello"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-decoration-element-types@en",
+      "entries": [
+        {
+          "id": "pag-inc",
+          "value": "pagina incipitaria"
+        },
+        {
+          "id": "pag-dec",
+          "value": "pagina decorata"
+        },
+        {
+          "id": "ill",
+          "value": "illustrazione"
+        },
+        {
+          "id": "orn",
+          "value": "ornamentazione"
+        },
+        {
+          "id": "dia",
+          "value": "diagramma"
+        },
+        {
+          "id": "ini-pla",
+          "value": "iniziali - semplici"
+        },
+        {
+          "id": "ini-wat",
+          "value": "iniziali - filigranate"
+        },
+        {
+          "id": "ini-orn",
+          "value": "iniziali - ornate"
+        },
+        {
+          "id": "ini-fig",
+          "value": "iniziali figurate"
+        },
+        {
+          "id": "ini-his",
+          "value": "iniziali istoriate"
+        },
+        {
+          "id": "par",
+          "value": "peritestuali"
+        },
+        {
+          "id": "wsp",
+          "value": "spazi bianchi"
+        }
+      ]
+    },
+    {
+      "id": "cod-decoration-element-typologies@en",
+      "entries": [
+        {
+          "id": "pag-inc.architectural",
+          "value": "frontespizio architettonico"
+        },
+        {
+          "id": "pag-dec.frontispiece",
+          "value": "antiporta"
+        },
+        {
+          "id": "pag-dec.architectural",
+          "value": "frontespizio architettonico"
+        },
+        {
+          "id": "ill.miniature",
+          "value": "miniatura"
+        },
+        {
+          "id": "ill.drawing",
+          "value": "disegno"
+        },
+        {
+          "id": "ill.tabular",
+          "value": "tabellare"
+        },
+        {
+          "id": "ill.papyrus",
+          "value": "campo libero"
+        },
+        {
+          "id": "ini-orn.braided",
+          "value": "a cappio intrecciato"
+        },
+        {
+          "id": "ini-orn.zoomrp",
+          "value": "zoomorfa"
+        },
+        {
+          "id": "ini-orn.phytomrp",
+          "value": "fitomorfa"
+        },
+        {
+          "id": "ini-orn.anthropomrp",
+          "value": "antropomorfa"
+        },
+        {
+          "id": "ini-orn.prism",
+          "value": "prismatica"
+        },
+        {
+          "id": "ini-orn.tendrils",
+          "value": "bianchi girari"
+        },
+        {
+          "id": "ini-orn.kaleidoscopic",
+          "value": "caleidoscopica"
+        },
+        {
+          "id": "ini-orn.geometric",
+          "value": "geometrica"
+        },
+        {
+          "id": "ini-orn.other",
+          "value": "altro"
+        },
+        {
+          "id": "ini-wat.split1",
+          "value": "fessa"
+        },
+        {
+          "id": "ini-wat.split2",
+          "value": "rifessa"
+        },
+        {
+          "id": "orn.clipeus",
+          "value": "clipeo"
+        },
+        {
+          "id": "orn.frame-arch",
+          "value": "cornice architettonica"
+        },
+        {
+          "id": "orn.frieze-swirl-w",
+          "value": "fregio a bianchi girari"
+        },
+        {
+          "id": "orn.frieze-swirl-w-fig",
+          "value": "fregio a bianchi girari figurato"
+        },
+        {
+          "id": "orn.frieze-swirl-w-hist",
+          "value": "fregio a bianchi girari istoriato"
+        },
+        {
+          "id": "orn.frieze-fig",
+          "value": "fregio figurato"
+        },
+        {
+          "id": "orn.frieze-hist",
+          "value": "fregio istoriato"
+        },
+        {
+          "id": "orn.frieze-orn",
+          "value": "fregio ornamentale"
+        },
+        {
+          "id": "orn.coat",
+          "value": "stemma"
+        },
+        {
+          "id": "orn.tab",
+          "value": "tabula ansata"
+        },
+        {
+          "id": "orn.other",
+          "value": "altro"
+        },
+        {
+          "id": "par.run-heads",
+          "value": "titoli correnti"
+        },
+        {
+          "id": "par.rubrication",
+          "value": "rubricatura"
+        },
+        {
+          "id": "par.paragraph",
+          "value": "segni di paragrafo"
+        },
+        {
+          "id": "par.cartulation",
+          "value": "cartulazione"
+        },
+        {
+          "id": "par.call-dec",
+          "value": "richiami decorati"
+        },
+        {
+          "id": "par.call-fig",
+          "value": "richiami figurati"
+        },
+        {
+          "id": "par.other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-decoration-flags@en",
+      "entries": [
+        {
+          "id": "not-original",
+          "value": "non originale"
+        },
+        {
+          "id": "incomplete",
+          "value": "incompleta"
+        }
+      ]
+    },
+    {
+      "id": "cod-decoration-type-hidden@en",
+      "entries": [
+        {
+          "id": "pag-inc",
+          "value": "positions lineHeight refSign"
+        },
+        {
+          "id": "pag-dec",
+          "value": "positions lineHeight refSign"
+        },
+        {
+          "id": "ill",
+          "value": "lineHeight refSign"
+        },
+        {
+          "id": "orn",
+          "value": "lineHeight refSign"
+        },
+        {
+          "id": "dia",
+          "value": "lineHeight refSign"
+        },
+        {
+          "id": "ini-pla",
+          "value": "typologies subject textRelation"
+        },
+        {
+          "id": "ini-wat",
+          "value": "subject textRelation"
+        },
+        {
+          "id": "ini-orn",
+          "value": "textRelation"
+        },
+        {
+          "id": "par",
+          "value": "textRelation lineHeight"
+        },
+        {
+          "id": "wsp",
+          "value": "colors gildings typologies techniques subject textRelation tools lineHeight refSign"
+        }
+      ]
+    },
+    {
+      "id": "cod-edit-colors@en",
+      "entries": [
+        {
+          "id": "dark-brown",
+          "value": "bruno scuro"
+        },
+        {
+          "id": "lite-brown",
+          "value": "bruno chiaro"
+        },
+        {
+          "id": "red",
+          "value": "rosso"
+        },
+        {
+          "id": "blue",
+          "value": "blu"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-edit-languages@en",
+      "entries": [
+        {
+          "id": "-",
+          "value": "---"
+        },
+        {
+          "id": "en",
+          "value": "inglese"
+        },
+        {
+          "id": "fr",
+          "value": "francese"
+        },
+        {
+          "id": "de",
+          "value": "tedesco"
+        },
+        {
+          "id": "grc",
+          "value": "greco"
+        },
+        {
+          "id": "el",
+          "value": "neogreco"
+        },
+        {
+          "id": "it",
+          "value": "italiano"
+        },
+        {
+          "id": "it-x-vulgar",
+          "value": "italiano volgare"
+        },
+        {
+          "id": "la",
+          "value": "latino"
+        },
+        {
+          "id": "la-x-vulgar",
+          "value": "latino volgare"
+        },
+        {
+          "id": "la-x-mix-it-vulgar",
+          "value": "latino+volgare"
+        },
+        {
+          "id": "es",
+          "value": "spagnolo"
+        }
+      ]
+    },
+    {
+      "id": "cod-edit-techniques@en",
+      "entries": [
+        {
+          "id": "ink",
+          "value": "inchiostro"
+        },
+        {
+          "id": "lapis",
+          "value": "lapis"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-edit-types@en",
+      "entries": [
+        {
+          "id": "text",
+          "value": "testo avventizio"
+        },
+        {
+          "id": "notes",
+          "value": "postille/annotazioni"
+        },
+        {
+          "id": "comment",
+          "value": "commento"
+        },
+        {
+          "id": "correction",
+          "value": "correzioni"
+        },
+        {
+          "id": "integration",
+          "value": "integrazione"
+        },
+        {
+          "id": "rubric",
+          "value": "rubriche"
+        },
+        {
+          "id": "para",
+          "value": "segni peritestuali"
+        },
+        {
+          "id": "title",
+          "value": "titoli correnti"
+        },
+        {
+          "id": "attention",
+          "value": "segni di attenzione"
+        },
+        {
+          "id": "ownership",
+          "value": "nota di possesso"
+        },
+        {
+          "id": "index",
+          "value": "indici"
+        },
+        {
+          "id": "drawing",
+          "value": "disegno"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-endleaf-materials@en",
+      "entries": [
+        {
+          "id": "parchment",
+          "value": "membr."
+        },
+        {
+          "id": "paper",
+          "value": "cart."
+        }
+      ]
+    },
+    {
+      "id": "cod-endleaf-types@en",
+      "entries": [
+        {
+          "id": "front",
+          "value": "ant."
+        },
+        {
+          "id": "back",
+          "value": "post."
+        }
+      ]
+    },
+    {
+      "id": "cod-hand-colors@en",
+      "entries": [
+        {
+          "id": "dark-brown",
+          "value": "bruno scuro"
+        },
+        {
+          "id": "lite-brown",
+          "value": "bruno chiaro"
+        },
+        {
+          "id": "red",
+          "value": "rosso"
+        },
+        {
+          "id": "blue",
+          "value": "blu"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-hand-scripts@en",
+      "entries": [
+        {
+          "id": "got",
+          "value": "gotica"
+        },
+        {
+          "id": "sgt",
+          "value": "semigotica"
+        },
+        {
+          "id": "mic",
+          "value": "minuscola canc."
+        },
+        {
+          "id": "mea",
+          "value": "mercantesca a."
+        },
+        {
+          "id": "crh",
+          "value": "corsiva um."
+        },
+        {
+          "id": "ant",
+          "value": "antiqua"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-hand-sign-types@en",
+      "entries": [
+        {
+          "id": "letter",
+          "value": "lettera"
+        },
+        {
+          "id": "punct",
+          "value": "interpunzione"
+        },
+        {
+          "id": "abbr",
+          "value": "abbreviazione"
+        },
+        {
+          "id": "nex",
+          "value": "nesso"
+        },
+        {
+          "id": "ligature",
+          "value": "legamento"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-hand-subscription-languages@en",
+      "targetId": "cod-edit-languages"
+    },
+    {
+      "id": "cod-hand-typologies@en",
+      "entries": [
+        {
+          "id": "text",
+          "value": "testo"
+        },
+        {
+          "id": "note",
+          "value": "postille"
+        },
+        {
+          "id": "comment",
+          "value": "commento"
+        },
+        {
+          "id": "correction",
+          "value": "correzioni"
+        },
+        {
+          "id": "integration",
+          "value": "integrazione"
+        },
+        {
+          "id": "rubric",
+          "value": "rubriche"
+        },
+        {
+          "id": "para",
+          "value": "segni peritestuali"
+        },
+        {
+          "id": "title",
+          "value": "titoli correnti"
+        },
+        {
+          "id": "attention",
+          "value": "segni di attenzione"
+        },
+        {
+          "id": "index",
+          "value": "indici"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-illum-instruction-colors@en",
+      "entries": [
+        {
+          "id": "black",
+          "value": "nero"
+        },
+        {
+          "id": "brown",
+          "value": "bruno"
+        },
+        {
+          "id": "red",
+          "value": "rosso"
+        }
+      ]
+    },
+    {
+      "id": "cod-illum-instruction-feats@en",
+      "entries": [
+        {
+          "id": "beneath",
+          "value": "sotto pellicola"
+        },
+        {
+          "id": "mirrored",
+          "value": "speculare"
+        },
+        {
+          "id": "erased",
+          "value": "cancellata"
+        },
+        {
+          "id": "faded",
+          "value": "evanida"
+        },
+        {
+          "id": "trimmed",
+          "value": "rifilata"
+        },
+        {
+          "id": "rewritten",
+          "value": "riscritta"
+        },
+        {
+          "id": "topographic",
+          "value": "topografica"
+        }
+      ]
+    },
+    {
+      "id": "cod-illum-instruction-languages@en",
+      "targetId": "cod-edit-languages"
+    },
+    {
+      "id": "cod-illum-instruction-scripts@en",
+      "entries": [
+        {
+          "id": "bastarda",
+          "value": "bastarda"
+        },
+        {
+          "id": "bastarda-chancery",
+          "value": "bastarda cancelleresca"
+        },
+        {
+          "id": "cursive",
+          "value": "corsiva"
+        },
+        {
+          "id": "cursive-notarial",
+          "value": "corsiva notarile"
+        },
+        {
+          "id": "cursive-humanistic",
+          "value": "corsiva umanistica"
+        },
+        {
+          "id": "merchant",
+          "value": "mercantesca"
+        },
+        {
+          "id": "textualis",
+          "value": "littera textualis"
+        },
+        {
+          "id": "textualis-simplified",
+          "value": "littera textualis sempl."
+        }
+      ]
+    },
+    {
+      "id": "cod-illum-instruction-tools@en",
+      "entries": [
+        {
+          "id": "pen",
+          "value": "penna"
+        },
+        {
+          "id": "pencil",
+          "value": "lapis"
+        },
+        {
+          "id": "lead-point",
+          "value": "mina di piombo"
+        },
+        {
+          "id": "dry-point",
+          "value": "punta secca"
+        },
+        {
+          "id": "silver-point",
+          "value": "punta d'argento"
+        }
+      ]
+    },
+    {
+      "id": "cod-illum-instruction-types@en",
+      "entries": [
+        {
+          "id": "rubrics",
+          "value": "rubriche"
+        },
+        {
+          "id": "instructions",
+          "value": "istruzioni"
+        },
+        {
+          "id": "instructions.:text",
+          "value": "istruzioni scritte"
+        },
+        {
+          "id": "instructions.guide",
+          "value": "istruzioni: guida"
+        },
+        {
+          "id": "instructions.ref",
+          "value": "istruzioni: rimando"
+        },
+        {
+          "id": "instructions.visual",
+          "value": "istruzioni: visive"
+        },
+        {
+          "id": "instructions.shorthand",
+          "value": "istruzioni: abbreviate"
+        },
+        {
+          "id": "instructions.color",
+          "value": "istruzioni: colore"
+        },
+        {
+          "id": "instructions.background",
+          "value": "istruzioni: sfondi"
+        },
+        {
+          "id": "references",
+          "value": "richiami"
+        },
+        {
+          "id": "references.alpha",
+          "value": "richiami: alfabetici"
+        },
+        {
+          "id": "references.alpha.lat",
+          "value": "richiami: alfabetici: latino"
+        },
+        {
+          "id": "references.alpha.grc",
+          "value": "richiami: alfabetici: greco"
+        },
+        {
+          "id": "references.num",
+          "value": "richiami: numerici"
+        },
+        {
+          "id": "references.num.roman",
+          "value": "richiami: numerici: romani"
+        },
+        {
+          "id": "references.num.arabic",
+          "value": "richiami: numerici: arabi"
+        },
+        {
+          "id": "references.sym",
+          "value": "richiami: simbolici"
+        }
+      ]
+    },
+    {
+      "id": "cod-illum-instruction-positions@en",
+      "entries": [
+        {
+          "id": "margin-top",
+          "value": "margine sup."
+        },
+        {
+          "id": "margin-inner",
+          "value": "margine int."
+        },
+        {
+          "id": "margin-outer",
+          "value": "margine est."
+        },
+        {
+          "id": "margin-bottom",
+          "value": "margine inf."
+        },
+        {
+          "id": "margin-bottom-inner",
+          "value": "margine inf. int."
+        },
+        {
+          "id": "margin-bottom-outer",
+          "value": "margine inf. est."
+        },
+        {
+          "id": "reserved",
+          "value": "area riservata"
+        },
+        {
+          "id": "intercolumn",
+          "value": "intercolumnio"
+        },
+        {
+          "id": "intercolumn-top",
+          "value": "intercolumnio sup."
+        },
+        {
+          "id": "intercolumn-bottom",
+          "value": "intercolumnio inf."
+        },
+        {
+          "id": "other-support",
+          "value": "altro supporto"
+        }
+      ]
+    },
+    {
+      "id": "cod-labels-col-n-features@en",
+      "entries": [
+        {
+          "id": "a",
+          "value": "alpha"
+        },
+        {
+          "id": "b",
+          "value": "beta"
+        }
+      ]
+    },
+    {
+      "id": "cod-labels-col-q-features@en",
+      "entries": [
+        {
+          "id": "quire-break",
+          "value": "cesura fasc."
+        }
+      ]
+    },
+    {
+      "id": "cod-layout-ruling-techniques@en",
+      "entries": [
+        {
+          "id": "-",
+          "value": "---"
+        },
+        {
+          "id": "dry",
+          "value": "a secco"
+        },
+        {
+          "id": "color",
+          "value": "a colore"
+        },
+        {
+          "id": "mine",
+          "value": "a mina di piombo"
+        },
+        {
+          "id": "ink",
+          "value": "a inchiostro"
+        },
+        {
+          "id": "fold",
+          "value": "per piegatura"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-numbering-colors@en",
+      "entries": [
+        {
+          "id": "dark-brown",
+          "value": "bruno scuro"
+        },
+        {
+          "id": "lite-brown",
+          "value": "bruno chiaro"
+        },
+        {
+          "id": "red",
+          "value": "rosso"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-numbering-positions@en",
+      "entries": [
+        {
+          "id": "mse",
+          "value": "marg.sup.est."
+        },
+        {
+          "id": "msc",
+          "value": "marg.sup.cen."
+        },
+        {
+          "id": "msi",
+          "value": "marg.sup.int."
+        },
+        {
+          "id": "mie",
+          "value": "marg.inf.est."
+        },
+        {
+          "id": "mic",
+          "value": "marg.inf.cen."
+        },
+        {
+          "id": "mii",
+          "value": "marg.inf.int."
+        },
+        {
+          "id": "is",
+          "value": "intercol.sup."
+        },
+        {
+          "id": "ii",
+          "value": "intercol.inf."
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-numbering-systems@en",
+      "entries": [
+        {
+          "id": "arabic",
+          "value": "arabo"
+        },
+        {
+          "id": "roman",
+          "value": "romano"
+        },
+        {
+          "id": "roman-arabic",
+          "value": "romano+arabo"
+        },
+        {
+          "id": "mix",
+          "value": "misto"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-numbering-techniques@en",
+      "entries": [
+        {
+          "id": "ink",
+          "value": "inchiostro"
+        },
+        {
+          "id": "lapis",
+          "value": "lapis"
+        },
+        {
+          "id": "mechanic",
+          "value": "n. meccanico"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-quire-features@en",
+      "entries": [
+        {
+          "id": "a",
+          "value": "alpha"
+        },
+        {
+          "id": "b",
+          "value": "beta"
+        }
+      ]
+    },
+    {
+      "id": "cod-quiresig-positions@en",
+      "entries": [
+        {
+          "id": "mse",
+          "value": "marg.sup.est."
+        },
+        {
+          "id": "msc",
+          "value": "marg.sup.cen."
+        },
+        {
+          "id": "msi",
+          "value": "marg.sup.int."
+        },
+        {
+          "id": "mie",
+          "value": "marg.inf.est."
+        },
+        {
+          "id": "mic",
+          "value": "marg.inf.cen."
+        },
+        {
+          "id": "mii",
+          "value": "marg.inf.int."
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-quiresig-systems@en",
+      "entries": [
+        {
+          "id": "arabic",
+          "value": "arabo"
+        },
+        {
+          "id": "roman",
+          "value": "romano"
+        },
+        {
+          "id": "alpha",
+          "value": "alfabetico"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-shelfmark-libraries@en",
+      "entries": [
+        {
+          "id": "biblioteca-comunale-ascoli-piceno",
+          "value": "Biblioteca Comunale (Ascoli Piceno)"
+        },
+        {
+          "id": "biblioteca-di-sfrancesco-nella-biblioteca-comunale",
+          "value": "Biblioteca di S.Francesco nella Biblioteca Comunale (Assisi)"
+        },
+        {
+          "id": "staats-und-stadtbibliothek",
+          "value": "Staats- und Stadtbibliothek (Augusta)"
+        },
+        {
+          "id": "university-of-texas-libraries",
+          "value": "University of Texas Libraries (Austin)"
+        },
+        {
+          "id": "biblioteca-de-catalunya",
+          "value": "Biblioteca de Catalunya (Barcellona)"
+        },
+        {
+          "id": "biblioteca-universitaria-barcellona",
+          "value": "Biblioteca Universitaria (Barcellona)"
+        },
+        {
+          "id": "biblioteca-mordini",
+          "value": "Biblioteca Mordini (Barga)"
+        },
+        {
+          "id": "universitatsbibliothek",
+          "value": "Universitätsbibliothek (Basilea)"
+        },
+        {
+          "id": "biblioteca-del-seminario-belluno",
+          "value": "Biblioteca del Seminario (Belluno)"
+        },
+        {
+          "id": "biblioteca-civica-angelo-mai",
+          "value": "Biblioteca civica Angelo Mai (Bergamo)"
+        },
+        {
+          "id": "koniglichen-archiv-berlino",
+          "value": "Königlichen Archiv (Berlino)"
+        },
+        {
+          "id": "kupferstichkabinett-berlino",
+          "value": "Kupferstichkabinett (Berlino)"
+        },
+        {
+          "id": "staatsbibliothek-prussischer-kulturbesitz-berlino",
+          "value": "Staatsbibliothek-Preußischer Kulturbesitz (Berlino)"
+        },
+        {
+          "id": "archivio-di-stato-bologna",
+          "value": "Archivio di Stato (Bologna)"
+        },
+        {
+          "id": "biblioteca-arcivescovile",
+          "value": "Biblioteca Arcivescovile (Bologna)"
+        },
+        {
+          "id": "biblioteca-comunale-carducci",
+          "value": "Biblioteca Comunale Carducci (Bologna)"
+        },
+        {
+          "id": "biblioteca-comunale-dellarchiginnasio",
+          "value": "Biblioteca Comunale dell'Archiginnasio (Bologna)"
+        },
+        {
+          "id": "biblioteca-di-casa-carducci",
+          "value": "Biblioteca di Casa Carducci (Bologna)"
+        },
+        {
+          "id": "biblioteca-universitaria-bologna",
+          "value": "Biblioteca Universitaria (Bologna)"
+        },
+        {
+          "id": "isabella-stewart-gardner-museum",
+          "value": "Isabella Stewart Gardner Museum (Boston)"
+        },
+        {
+          "id": "biblioteca-civica-queriniana",
+          "value": "Biblioteca civica Queriniana (Brescia)"
+        },
+        {
+          "id": "bibliotheque-royale-de-belgique",
+          "value": "Bibliothèque Royale de Belgique (Bruxelles)"
+        },
+        {
+          "id": "orszagos-szechenyi-konyvtar",
+          "value": "Országos Széchényi Könyvtár (Budapest)"
+        },
+        {
+          "id": "eotvos-lorand-tudomanyegyetem-egyetemi-konyvtar",
+          "value": "Eötvös Loránd Tudományegyetem Egyetemi Könyvtár (Budapest)"
+        },
+        {
+          "id": "archivio-comunale-cagli",
+          "value": "Archivio Comunale (Cagli)"
+        },
+        {
+          "id": "biblioteca-mangaroni-brancuti",
+          "value": "Biblioteca Mangaroni-Brancuti (Cagli)"
+        },
+        {
+          "id": "biblioteca-universitaria-cagliari",
+          "value": "Biblioteca Universitaria (Cagliari)"
+        },
+        {
+          "id": "houghton-library-cambridge-ma",
+          "value": "Houghton Library (Cambridge (MA))"
+        },
+        {
+          "id": "university-library-cambridge",
+          "value": "University Library (Cambridge)"
+        },
+        {
+          "id": "biblioteca-comunale-valentiniana",
+          "value": "Biblioteca Comunale Valentiniana (Camerino)"
+        },
+        {
+          "id": "bibliotheque-municipale-linguibertine",
+          "value": "Bibliothèque municipale L'Inguibertine (Carpentras)"
+        },
+        {
+          "id": "biblioteca-monastero-santa-maria-dei-miracoli",
+          "value": "Biblioteca Monastero Santa Maria dei miracoli (Casalbordino)"
+        },
+        {
+          "id": "archivio-di-stato-catania",
+          "value": "Archivio di Stato (Catania)"
+        },
+        {
+          "id": "biblioteche-riunite-civica-e-a-ursino-recupero",
+          "value": "Biblioteche riunite Civica e A. Ursino Recupero (Catania)"
+        },
+        {
+          "id": "archivo-historico",
+          "value": "Archivo Històrico (Cervera)"
+        },
+        {
+          "id": "biblioteque-du-chateau",
+          "value": "Bibliotèque du château (Chantilly)"
+        },
+        {
+          "id": "archivio-notarile-chiavari",
+          "value": "Archivio Notarile (Chiavari)"
+        },
+        {
+          "id": "banco-di-chiavari-e-della-riviera-ligure",
+          "value": "Banco di Chiavari e della Riviera Ligure (Chiavari)"
+        },
+        {
+          "id": "biblioteca-della-societa-economica",
+          "value": "Biblioteca della Società economica (Chiavari)"
+        },
+        {
+          "id": "the-joseph-regenstein-library",
+          "value": "The Joseph Regenstein Library (Chicago)"
+        },
+        {
+          "id": "national-library-of-south-africa",
+          "value": "National Library of South Africa (Città del Capo)"
+        },
+        {
+          "id": "biblioteca-apostolica-vaticana",
+          "value": "Biblioteca Apostolica Vaticana (Città del Vaticano)"
+        },
+        {
+          "id": "biblioteca-academiei-romane",
+          "value": "Biblioteca Academiei Române (Cluj-Napoca)"
+        },
+        {
+          "id": "collezione-privata-collezione-privata",
+          "value": "Collezione privata (Collezione privata)"
+        },
+        {
+          "id": "fondation-martin-bodmer",
+          "value": "Fondation Martin Bodmer (Cologny)"
+        },
+        {
+          "id": "biblioteca-comunale-corinaldo",
+          "value": "Biblioteca Comunale (Corinaldo)"
+        },
+        {
+          "id": "biblioteca-comunale-e-dellaccademia-etrusca",
+          "value": "Biblioteca Comunale e dell'Accademia Etrusca (Cortona)"
+        },
+        {
+          "id": "biblioteca-comunale-crema",
+          "value": "Biblioteca Comunale (Crema)"
+        },
+        {
+          "id": "archivio-di-stato-cremona",
+          "value": "Archivio di Stato (Cremona)"
+        },
+        {
+          "id": "biblioteca-statale-cremona",
+          "value": "Biblioteca Statale (Cremona)"
+        },
+        {
+          "id": "sachsische-landesbibliothek-staats-und-universitatsbibliothek-dresden",
+          "value": "Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden (Dresda)"
+        },
+        {
+          "id": "foegyhazmegyei-konyvtar",
+          "value": "Foegyházmegyei Könyvtár (Eger)"
+        },
+        {
+          "id": "stiftsbibliothek",
+          "value": "Stiftsbibliothek (Einsiedeln)"
+        },
+        {
+          "id": "real-biblioteca-del-monasterio-de-san-lorenzo",
+          "value": "Real Biblioteca del Monasterio de San Lorenzo (El Escorial)"
+        },
+        {
+          "id": "biblioteca-comunale-fabriano",
+          "value": "Biblioteca Comunale (Fabriano)"
+        },
+        {
+          "id": "biblioteca-civica-romolo-spezioli",
+          "value": "Biblioteca civica Romolo Spezioli (Fermo)"
+        },
+        {
+          "id": "biblioteca-comunale-ariostea",
+          "value": "Biblioteca Comunale Ariostea (Ferrara)"
+        },
+        {
+          "id": "biblioteca-dellaccademia-della-crusca",
+          "value": "Biblioteca dell'Accademia della Crusca (Firenze)"
+        },
+        {
+          "id": "archivio-degli-innocenti",
+          "value": "Archivio degli Innocenti (Firenze)"
+        },
+        {
+          "id": "archivio-di-stato-firenze",
+          "value": "Archivio di Stato (Firenze)"
+        },
+        {
+          "id": "biblioteca-della-societa-dantesca-italiana",
+          "value": "Biblioteca della Società Dantesca Italiana (Firenze)"
+        },
+        {
+          "id": "biblioteca-marucelliana",
+          "value": "Biblioteca Marucelliana (Firenze)"
+        },
+        {
+          "id": "biblioteca-medicea-laurenziana",
+          "value": "Biblioteca Medicea Laurenziana (Firenze)"
+        },
+        {
+          "id": "biblioteca-moreniana",
+          "value": "Biblioteca Moreniana (Firenze)"
+        },
+        {
+          "id": "biblioteca-nazionale-centrale-firenze",
+          "value": "Biblioteca nazionale centrale (Firenze)"
+        },
+        {
+          "id": "biblioteca-ricasoli-firidolfi",
+          "value": "Biblioteca Ricasoli Firidolfi (Firenze)"
+        },
+        {
+          "id": "biblioteca-riccardiana",
+          "value": "Biblioteca Riccardiana (Firenze)"
+        },
+        {
+          "id": "biblioteca-della-fondazione-palazzo-strozzi",
+          "value": "Biblioteca della Fondazione Palazzo Strozzi (Firenze)"
+        },
+        {
+          "id": "collezione-aldo-olschki",
+          "value": "Collezione Aldo Olschki (Firenze)"
+        },
+        {
+          "id": "monastero-carmelitano-di-s-maria-degli-angeli",
+          "value": "Monastero Carmelitano di S. Maria degli Angeli (Firenze)"
+        },
+        {
+          "id": "societa-dantesca-italiana",
+          "value": "Società Dantesca Italiana (Firenze)"
+        },
+        {
+          "id": "gallerie-degli-uffizi-gabinetto-dei-disegni-e-delle-stampe",
+          "value": "Gallerie degli Uffizi-Gabinetto dei Disegni e delle Stampe (Firenze)"
+        },
+        {
+          "id": "museo-della-stampa-jacopo-da-fivizzano",
+          "value": "Museo della stampa Jacopo da Fivizzano (Fivizzano)"
+        },
+        {
+          "id": "biblioteca-boccolini",
+          "value": "Biblioteca Boccolini (Foligno)"
+        },
+        {
+          "id": "biblioteca-pagliarini",
+          "value": "Biblioteca Pagliarini (Foligno)"
+        },
+        {
+          "id": "biblioteca-comunale-aurelio-saffi",
+          "value": "Biblioteca Comunale Aurelio Saffi (Forlì)"
+        },
+        {
+          "id": "archivio-storico-fossato-di-vico",
+          "value": "Archivio Storico (Fossato di Vico)"
+        },
+        {
+          "id": "stadt-und-universitatsbibliothek-francoforte-sul-meno",
+          "value": "Stadt- und Universitätsbibliothek (Francoforte sul Meno)"
+        },
+        {
+          "id": "archivio-capitolare-di-san-lorenzo",
+          "value": "Archivio Capitolare di San Lorenzo (Genova)"
+        },
+        {
+          "id": "archivio-di-stato-genova",
+          "value": "Archivio di Stato (Genova)"
+        },
+        {
+          "id": "biblioteca-civica-berio",
+          "value": "Biblioteca civica Berio (Genova)"
+        },
+        {
+          "id": "biblioteca-durazzo-pallavicini-di-proprieta-della-marchesa-carlotta-cattaneo-adorno-giustiniani",
+          "value": "Biblioteca Durazzo-Pallavicini, di proprietà della Marchesa Carlotta Cattaneo Adorno Giustiniani (Genova)"
+        },
+        {
+          "id": "collezione-privata-scolari-genova",
+          "value": "Collezione privata (Scolari) (Genova)"
+        },
+        {
+          "id": "university-library-gerusalemme",
+          "value": "University Library (Gerusalemme)"
+        },
+        {
+          "id": "bibliotheque-de-luniversite-ginevra",
+          "value": "Bibliothèque de l'Université (Ginevra)"
+        },
+        {
+          "id": "glasgow-university-library",
+          "value": "Glasgow University Library (Glasgow)"
+        },
+        {
+          "id": "bibliotheque-municipale-grenoble",
+          "value": "Bibliothèque Municipale (Grenoble)"
+        },
+        {
+          "id": "universitats-und-landesbibliothek-sachsen-anhalt-halle-saale",
+          "value": "Universitäts- und Landesbibliothek Sachsen-Anhalt (Halle (Saale))"
+        },
+        {
+          "id": "bibliothek-des-christianeum-amburgo",
+          "value": "Bibliothek des Christianeum (Amburgo )"
+        },
+        {
+          "id": "library-of-acton-griscom-high-point-nj-non-aggiornata",
+          "value": "Library of Acton Griscom (High Point (New Jersey) NON AGGIORNATA)"
+        },
+        {
+          "id": "holkham-hall-library-of-the-earl-of-leicester",
+          "value": "Holkham Hall, Library of the Earl of Leicester (Holkham)"
+        },
+        {
+          "id": "biblioteca-comunale-imola",
+          "value": "Biblioteca Comunale (Imola)"
+        },
+        {
+          "id": "archivio-privato-borromeo-isola-bella",
+          "value": "Archivio privato Borromeo (Isola Bella)"
+        },
+        {
+          "id": "cornell-university-library-ithaca-ny",
+          "value": "Cornell University Library (Ithaca (NY))"
+        },
+        {
+          "id": "det-kongelige-bibliotek",
+          "value": "Det Kongelige Bibliotek (Copenaghen)"
+        },
+        {
+          "id": "biblioteka-kornicka-polskiej-akademii-nauk",
+          "value": "Biblioteka Kórnicka Polskiej Akademii Nauk (Kórnik)"
+        },
+        {
+          "id": "biblioteka-ksiazat-czartoryskich-cracovia",
+          "value": "Biblioteka Książąt Czartoryskich (Cracovia)"
+        },
+        {
+          "id": "zamecka-knihovna-lazne-kynzvart",
+          "value": "Zámecká knihovna  (Lázně Kynžvart)"
+        },
+        {
+          "id": "archivio-di-stato-laquila",
+          "value": "Archivio di Stato (L'Aquila)"
+        },
+        {
+          "id": "archivio-notarile-distrettuale-la-spezia",
+          "value": "Archivio Notarile Distrettuale (La Spezia)"
+        },
+        {
+          "id": "collezione-privata-pica-alfieri-laquila",
+          "value": "Collezione privata Pica Alfieri (L'Aquila)"
+        },
+        {
+          "id": "biblioteca-nacional-de-portugal",
+          "value": "Biblioteca Nacional de Portugal (Lisbona)"
+        },
+        {
+          "id": "biblioteca-comunale-laudense",
+          "value": "Biblioteca Comunale Laudense (Lodi)"
+        },
+        {
+          "id": "the-british-library-londra",
+          "value": "The British Library (Londra)"
+        },
+        {
+          "id": "the-library-and-muniment-room-of-westminster-abbey",
+          "value": "The Library and Muniment Room of Westminster Abbey (Londra)"
+        },
+        {
+          "id": "biblioteca-statale-lucca",
+          "value": "Biblioteca Statale (Lucca)"
+        },
+        {
+          "id": "archivio-di-stato-lucca",
+          "value": "Archivio di Stato (Lucca)"
+        },
+        {
+          "id": "biblioteca-dei-canonici-di-s-martino",
+          "value": "Biblioteca dei Canonici di S. Martino (Lucca)"
+        },
+        {
+          "id": "bibliotheque-municipale-lyon",
+          "value": "Bibliothèque municipale  (Lyon)"
+        },
+        {
+          "id": "archivio-di-stato-macerata",
+          "value": "Archivio di Stato (Macerata)"
+        },
+        {
+          "id": "biblioteca-historica-marques-de-valdecilla",
+          "value": "Biblioteca Histórica Marqués de Valdecilla (Madrid)"
+        },
+        {
+          "id": "biblioteca-nacional-de-espana",
+          "value": "Biblioteca Nacional de España (Madrid)"
+        },
+        {
+          "id": "john-rylands-research-institute-and-library",
+          "value": "John Rylands Research Institute and Library (Manchester)"
+        },
+        {
+          "id": "biblioteca-comunale-teresiana",
+          "value": "Biblioteca Comunale Teresiana (Mantova)"
+        },
+        {
+          "id": "biblioteca-dei-conti-castiglioni",
+          "value": "Biblioteca dei Conti Castiglioni (Mantova)"
+        },
+        {
+          "id": "archivio-storico-civico-e-biblioteca-trivulziana",
+          "value": "Archivio Storico Civico e Biblioteca Trivulziana (Milano)"
+        },
+        {
+          "id": "veneranda-biblioteca-ambrosiana",
+          "value": "Veneranda Biblioteca Ambrosiana (Milano)"
+        },
+        {
+          "id": "biblioteca-nazionale-braidense",
+          "value": "Biblioteca Nazionale Braidense (Milano)"
+        },
+        {
+          "id": "collezione-privata-della-famiglia-villa-milano",
+          "value": "Collezione privata della famiglia Villa (Milano)"
+        },
+        {
+          "id": "collezione-privata-milano",
+          "value": "Collezione privata (Milano)"
+        },
+        {
+          "id": "archivio-di-stato-modena",
+          "value": "Archivio di Stato (Modena)"
+        },
+        {
+          "id": "biblioteca-estense-universitaria",
+          "value": "Biblioteca Estense Universitaria (Modena)"
+        },
+        {
+          "id": "archivio-storico-comunale-montalcino",
+          "value": "Archivio Storico Comunale (Montalcino)"
+        },
+        {
+          "id": "biblioteca-statale-del-monumento-nazionale-di-montecassino",
+          "value": "Biblioteca Statale del Monumento Nazionale di Montecassino (Montecassino)"
+        },
+        {
+          "id": "bibliotheque-historique-de-la-faculte-de-medecine-montpellier",
+          "value": "Bibliothèque Historique de la Faculté de Médecine (Montpellier)"
+        },
+        {
+          "id": "the-asiatic-society-mumbai",
+          "value": "The Asiatic Society (Mumbai)"
+        },
+        {
+          "id": "bayerische-staatsbibliothek-munchen",
+          "value": "Bayerische Staatsbibliothek (Monaco di Baviena)"
+        },
+        {
+          "id": "biblioteca-della-societa-napoletana-di-storia-patria",
+          "value": "Biblioteca della Società Napoletana di Storia Patria (Napoli)"
+        },
+        {
+          "id": "biblioteca-nazionale-vittorio-emanuele-iii",
+          "value": "Biblioteca Nazionale Vittorio Emanuele III (Napoli)"
+        },
+        {
+          "id": "biblioteca-dei-girolamini",
+          "value": "Biblioteca dei Girolamini (Napoli)"
+        },
+        {
+          "id": "beinecke-rare-book-and-manuscript-library",
+          "value": "Beinecke Rare Book & Manuscript Library  (New Haven (Connecticut))"
+        },
+        {
+          "id": "collezione-privata-new-york",
+          "value": "Collezione privata (New York)"
+        },
+        {
+          "id": "the-morgan-library-and-museum",
+          "value": "The Morgan Library & Museum (New York)"
+        },
+        {
+          "id": "archivio-storico-comunale-nonantola",
+          "value": "Archivio Storico Comunale (Nonantola)"
+        },
+        {
+          "id": "biblioteca-civica-carlo-negroni",
+          "value": "Biblioteca civica Carlo Negroni (Novara)"
+        },
+        {
+          "id": "bodleian-libraries",
+          "value": "Bodleian Libraries (Oxford)"
+        },
+        {
+          "id": "taylor-institution-library-oxford",
+          "value": "Taylor Institution Library  (Oxford)"
+        },
+        {
+          "id": "biblioteca-antoniana-padova",
+          "value": "Biblioteca Antoniana (Padova)"
+        },
+        {
+          "id": "biblioteca-civica-padova",
+          "value": "Biblioteca civica (Padova)"
+        },
+        {
+          "id": "biblioteca-del-seminario-vescovile-padova",
+          "value": "Biblioteca del Seminario Vescovile (Padova)"
+        },
+        {
+          "id": "biblioteca-universitaria-padova",
+          "value": "Biblioteca Universitaria (Padova)"
+        },
+        {
+          "id": "biblioteca-centrale-della-regione-siciliana",
+          "value": "Biblioteca Centrale della Regione Siciliana (Palermo)"
+        },
+        {
+          "id": "biblioteca-comunale-palermo",
+          "value": "Biblioteca Comunale (Palermo)"
+        },
+        {
+          "id": "bibliotheque-de-larsenal-bnf-parigi",
+          "value": "Bibliothèque de l'Arsenal (BnF) (Parigi)"
+        },
+        {
+          "id": "bibliotheque-la-valliere-parigi",
+          "value": "Bibliothèque La Vallière (Parigi)"
+        },
+        {
+          "id": "bibliotheque-mazarine-parigi",
+          "value": "Bibliothèque Mazarine (Parigi)"
+        },
+        {
+          "id": "bibliotheque-nationale-de-france",
+          "value": "Bibliothèque nationale de France (Parigi)"
+        },
+        {
+          "id": "bibliotheque-sainte-genevieve",
+          "value": "Bibliothèque Sainte-Genevieve (Parigi)"
+        },
+        {
+          "id": "librairie-nepveu",
+          "value": "Librairie Nepveu (Parigi)"
+        },
+        {
+          "id": "biblioteca-palatina-parma",
+          "value": "Biblioteca Palatina (Parma)"
+        },
+        {
+          "id": "archivio-e-biblioteca-dellalmo-collegio-borromeo",
+          "value": "Archivio e Biblioteca dell'Almo Collegio Borromeo (Pavia)"
+        },
+        {
+          "id": "biblioteca-universitaria-pavia",
+          "value": "Biblioteca Universitaria (Pavia)"
+        },
+        {
+          "id": "biblioteca-e-archivio-del-collegio-ghislieri",
+          "value": "Biblioteca e Archivio del Collegio Ghislieri (Pavia)"
+        },
+        {
+          "id": "archivio-di-stato-perugia",
+          "value": "Archivio di Stato (Perugia)"
+        },
+        {
+          "id": "archivio-storico-del-capitolo-di-san-pietro",
+          "value": "Archivio Storico del Capitolo di San Pietro (Perugia)"
+        },
+        {
+          "id": "biblioteca-comunale-augusta-perugia",
+          "value": "Biblioteca Comunale Augusta (Perugia)"
+        },
+        {
+          "id": "biblioteca-oliveriana",
+          "value": "Biblioteca Oliveriana (Pesaro)"
+        },
+        {
+          "id": "biblioteca-passerini-landi",
+          "value": "Biblioteca Passerini-Landi (Piacenza)"
+        },
+        {
+          "id": "biblioteca-della-scuola-normale-superiore-pisa",
+          "value": "Biblioteca della Scuola Normale Superiore (Pisa)"
+        },
+        {
+          "id": "archivio-capitolare-del-duomo-pistoia",
+          "value": "Archivio Capitolare del Duomo (Pistoia)"
+        },
+        {
+          "id": "archivio-di-stato-pistoia",
+          "value": "Archivio di Stato (Pistoia)"
+        },
+        {
+          "id": "biblioteca-forteguerriana",
+          "value": "Biblioteca Forteguerriana (Pistoia)"
+        },
+        {
+          "id": "biblioteca-comunale-rilli-vettori",
+          "value": "Biblioteca Comunale Rilli-Vettori (Poppi)"
+        },
+        {
+          "id": "narodni-knihovna-ceske-republiky",
+          "value": "Národní knihovna České republiky (Praga)"
+        },
+        {
+          "id": "biblioteca-roncioniana",
+          "value": "Biblioteca Roncioniana (Prato)"
+        },
+        {
+          "id": "biblioteca-classense",
+          "value": "Biblioteca Classense (Ravenna)"
+        },
+        {
+          "id": "biblioteca-del-centro-dantesco-dei-frati-minori-conventuali",
+          "value": "Biblioteca del Centro Dantesco dei Frati Minori Conventuali (Ravenna)"
+        },
+        {
+          "id": "archivio-di-stato-reggio-emilia",
+          "value": "Archivio di Stato (Reggio Emilia)"
+        },
+        {
+          "id": "biblioteca-panizzi",
+          "value": "Biblioteca Panizzi (Reggio Emilia)"
+        },
+        {
+          "id": "archivio-di-stato-rieti",
+          "value": "Archivio di Stato  (Rieti)"
+        },
+        {
+          "id": "biblioteca-paroiana",
+          "value": "Biblioteca Paroiana (Rieti)"
+        },
+        {
+          "id": "biblioteca-civica-gambalunga",
+          "value": "Biblioteca civica Gambalunga (Rimini)"
+        },
+        {
+          "id": "archivio-storico-capitolino",
+          "value": "Archivio Storico Capitolino (Roma)"
+        },
+        {
+          "id": "biblioteca-albani-roma",
+          "value": "Biblioteca Albani (Roma)"
+        },
+        {
+          "id": "biblioteca-angelica",
+          "value": "Biblioteca Angelica (Roma)"
+        },
+        {
+          "id": "biblioteca-casanatense",
+          "value": "Biblioteca Casanatense (Roma)"
+        },
+        {
+          "id": "biblioteca-corsiniana-dellaccademia-nazionale-dei-lincei",
+          "value": "Biblioteca Corsiniana dell'Accademia Nazionale dei Lincei (Roma)"
+        },
+        {
+          "id": "biblioteca-dellistituto-biblico-pontificio",
+          "value": "Biblioteca dell'Istituto Biblico Pontificio (Roma)"
+        },
+        {
+          "id": "biblioteca-nazionale-centrale-roma",
+          "value": "Biblioteca Nazionale Centrale (Roma)"
+        },
+        {
+          "id": "biblioteca-slusiana",
+          "value": "Biblioteca Slusiana (Roma)"
+        },
+        {
+          "id": "biblioteca-universitaria-alessandrina",
+          "value": "Biblioteca Universitaria Alessandrina (Roma)"
+        },
+        {
+          "id": "biblioteca-vallicelliana",
+          "value": "Biblioteca Vallicelliana (Roma)"
+        },
+        {
+          "id": "casa-di-dante-in-roma",
+          "value": "Casa di Dante in Roma (Roma)"
+        },
+        {
+          "id": "christies-italy",
+          "value": "Christie's Italy (Roma)"
+        },
+        {
+          "id": "collezione-dei-marchesi-guidi-di-bagno",
+          "value": "Collezione dei marchesi Guidi di Bagno (Roma)"
+        },
+        {
+          "id": "collezione-privata-roma",
+          "value": "Collezione privata (Roma)"
+        },
+        {
+          "id": "fondazione-camillo-caetani",
+          "value": "Fondazione Camillo Caetani (Roma)"
+        },
+        {
+          "id": "libreria-clara-querzola-dott-piero-pellizani",
+          "value": "Libreria Clara Querzola, Dott. Piero Pellizani (Roma)"
+        },
+        {
+          "id": "biblioteca-civica-tartarotti-rovereto",
+          "value": "\"Biblioteca civica \"Tartarotti\" (Rovereto)\""
+        },
+        {
+          "id": "biblioteca-dellaccademia-dei-concordi",
+          "value": "Biblioteca dell’Accademia dei Concordi (Rovigo)"
+        },
+        {
+          "id": "civica-biblioteca-guarneriana",
+          "value": "Civica Biblioteca Guarneriana (San Daniele del Friuli)"
+        },
+        {
+          "id": "comune-di-san-gimignano",
+          "value": "Comune di San Gimignano (San Gimignano)"
+        },
+        {
+          "id": "real-biblioteca-del-monasterio-de-san-lorenzo-el-escorial",
+          "value": "Real Biblioteca del Monasterio de San Lorenzo (San Lorenzo de el Escorial)"
+        },
+        {
+          "id": "archivio-di-stato-della-repubblica-di-san-marino",
+          "value": "Archivio di Stato della Repubblica di San Marino (San Marino)"
+        },
+        {
+          "id": "biblioteka-rossijskoj-akademii-nauk",
+          "value": "Biblioteka Rossijskoj Akademii Nauk (San Pietroburgo)"
+        },
+        {
+          "id": "museo-moesano",
+          "value": "Museo Moesano (San Vittore)"
+        },
+        {
+          "id": "biblioteca-comunale-tommaso-branchini",
+          "value": "Biblioteca Comunale “Tommaso Branchini” (Sant’Agata Bolognese)"
+        },
+        {
+          "id": "archivio-di-stato-savona",
+          "value": "Archivio di Stato (Savona)"
+        },
+        {
+          "id": "biblioteca-civica-anton-giulio-barrili",
+          "value": "Biblioteca civica Anton Giulio Barrili (Savona)"
+        },
+        {
+          "id": "biblioteca-comunale-antonelliana-e-archivio-storico",
+          "value": "Biblioteca Comunale Antonelliana e Archivio Storico (Senigallia)"
+        },
+        {
+          "id": "archivio-di-stato-siena",
+          "value": "Archivio di Stato (Siena)"
+        },
+        {
+          "id": "archivio-notarile-distrettuale-siena",
+          "value": "Archivio Notarile Distrettuale (Siena)"
+        },
+        {
+          "id": "biblioteca-comunale-degli-intronati",
+          "value": "Biblioteca Comunale degli Intronati (Siena)"
+        },
+        {
+          "id": "biblioteca-del-prof-domenico-maffei",
+          "value": "Biblioteca del prof. Domenico Maffei (Siena)"
+        },
+        {
+          "id": "biblioteca-capitular-y-colombina",
+          "value": "Biblioteca Capitular y Colombina (Siviglia)"
+        },
+        {
+          "id": "pfalzische-landesbibliothek",
+          "value": "Pfalzische Landesbibliothek (Speyer)"
+        },
+        {
+          "id": "bibliotheque-nationale-et-universitaire-de-strasbourg",
+          "value": "Bibliothèque nationale et universitaire de Strasbourg (Strasbourg)"
+        },
+        {
+          "id": "wurttembergische-landesbibliothek-stuttgart",
+          "value": "Württembergische Landesbibliothek (Stuttgart (Stoccarda))"
+        },
+        {
+          "id": "biblioteca-del-cabildo-primado-de-toledo",
+          "value": "Biblioteca del Cabildo Primado de Toledo (Toledo)"
+        },
+        {
+          "id": "biblioteca-nazionale-universitaria-di-torino",
+          "value": "Biblioteca Nazionale Universitaria di Torino (Torino)"
+        },
+        {
+          "id": "biblioteca-reale-torino",
+          "value": "Biblioteca Reale (Torino)"
+        },
+        {
+          "id": "collezione-privata-livio-ambrogio-torino",
+          "value": "Collezione privata Livio Ambrogio (Torino)"
+        },
+        {
+          "id": "archivio-di-stato-trapani",
+          "value": "Archivio di Stato (Trapani)"
+        },
+        {
+          "id": "biblioteca-diocesana-vigilianum",
+          "value": "Biblioteca Diocesana Vigilianum (Trento)"
+        },
+        {
+          "id": "biblioteca-comunale-treviso",
+          "value": "Biblioteca Comunale (Treviso)"
+        },
+        {
+          "id": "biblioteca-capitolare-treviso",
+          "value": "Biblioteca Capitolare (Treviso)"
+        },
+        {
+          "id": "stadtbibliothek-treviri",
+          "value": "Stadtbibliothek (Treviri)"
+        },
+        {
+          "id": "biblioteca-civica-attilio-hortis",
+          "value": "Biblioteca civica Attilio Hortis (Trieste)"
+        },
+        {
+          "id": "biblioteca-arcivescovile-e-bartoliniana",
+          "value": "Biblioteca Arcivescovile e Bartoliniana (Udine)"
+        },
+        {
+          "id": "biblioteca-arcivescovile-udine",
+          "value": "Biblioteca Arcivescovile (Udine)"
+        },
+        {
+          "id": "biblioteca-civica-vincenzo-joppi",
+          "value": "Biblioteca civica \"Vincenzo Joppi\" (Udine)"
+        },
+        {
+          "id": "biblioteca-del-conte-gaetano-perusini",
+          "value": "Biblioteca del conte Gaetano Perusini (Udine)"
+        },
+        {
+          "id": "biblioteca-del-seminario-arcivescovile-udine",
+          "value": "Biblioteca del Seminario Arcivescovile (Udine)"
+        },
+        {
+          "id": "biblioteca-florio",
+          "value": "Biblioteca Florio (Udine)"
+        },
+        {
+          "id": "biblioteca-torriani",
+          "value": "Biblioteca Torriani (Udine)"
+        },
+        {
+          "id": "carolina-rediviva-bibliotek",
+          "value": "Carolina Rediviva - Bibliotek (Uppsala)"
+        },
+        {
+          "id": "mediatheque-simone-veil",
+          "value": "Médiathèque Simone Veil (Valenciennes)"
+        },
+        {
+          "id": "biblioteca-historica-de-santa-cruz",
+          "value": "Biblioteca Histórica de Santa Cruz (Valladolid)"
+        },
+        {
+          "id": "archivio-di-stato-venezia",
+          "value": "Archivio di Stato (Venezia)"
+        },
+        {
+          "id": "biblioteca-crasso",
+          "value": "Biblioteca Crasso (Venezia)"
+        },
+        {
+          "id": "biblioteca-del-museo-correr",
+          "value": "Biblioteca del Museo Correr (Venezia)"
+        },
+        {
+          "id": "biblioteca-nazionale-marciana",
+          "value": "Biblioteca Nazionale Marciana (Venezia)"
+        },
+        {
+          "id": "biblioteca-pier-catterino-zeno",
+          "value": "Biblioteca Pier Catterino Zeno (Venezia)"
+        },
+        {
+          "id": "santantonio-venezia",
+          "value": "Sant'Antonio (Venezia)"
+        },
+        {
+          "id": "biblioteca-giovardiana",
+          "value": "Biblioteca Giovardiana (Veroli)"
+        },
+        {
+          "id": "biblioteca-capitolare-verona",
+          "value": "Biblioteca Capitolare (Verona)"
+        },
+        {
+          "id": "biblioteca-civica-verona",
+          "value": "Biblioteca civica (Verona)"
+        },
+        {
+          "id": "biblioteca-della-fondazione-centro-studi-campostrini",
+          "value": "Biblioteca della Fondazione Centro Studi Campostrini (Verona)"
+        },
+        {
+          "id": "biblioteca-del-seminario-vescovile-verona",
+          "value": "Biblioteca del Seminario Vescovile (Verona)"
+        },
+        {
+          "id": "archivio-storico-comunale-verzuolo",
+          "value": "Archivio Storico Comunale (Verzuolo)"
+        },
+        {
+          "id": "biblioteca-privata-v-capialbi",
+          "value": "Biblioteca privata V. Capialbi (Vibo Valentia Marina)"
+        },
+        {
+          "id": "biblioteca-civica-bertoliana",
+          "value": "Biblioteca civica Bertoliana (Vicenza)"
+        },
+        {
+          "id": "osterreichische-nationalbibliothek",
+          "value": "Österreichische Nationalbibliothek (Vienna)"
+        },
+        {
+          "id": "istituto-arti-e-mestieri-roncalli",
+          "value": "Istituto Arti e Mestieri Roncalli (Vigevano)"
+        },
+        {
+          "id": "biblioteca-guarnacci",
+          "value": "Biblioteca Guarnacci (Volterra)"
+        },
+        {
+          "id": "wellesley-college-library-wellesley-ma",
+          "value": "Wellesley College Library (Wellesley (Massachusetts))"
+        },
+        {
+          "id": "zisterzienserabtei-wilhering",
+          "value": "Zisterzienserabtei  (Wilhering)"
+        },
+        {
+          "id": "williams-college-chapin-library-of-rare-books-williamstown-ma",
+          "value": "Williams College – Chapin Library of Rare Books (Williamstown (Massachussetts))"
+        },
+        {
+          "id": "eton-college-library-windsor",
+          "value": "Eton College Library (Windsor)"
+        },
+        {
+          "id": "herzog-august-bibliothek",
+          "value": "Herzog August Bibliothek (Wolfenbuttel)"
+        },
+        {
+          "id": "biblioteka-uniwersytecka-breslavia",
+          "value": "Biblioteka Uniwersytecka (Breslavia)"
+        },
+        {
+          "id": "miejska-biblioteka-publiczna-breslavia",
+          "value": "Miejska Biblioteka Publiczna (Breslavia)"
+        },
+        {
+          "id": "statni-okresni-archiv-znojmo",
+          "value": "Státní okresní archiv (Znojmo)"
+        }
+      ]
+    },
+    {
+      "id": "cod-shelfmark-tags@en",
+      "entries": [
+        {
+          "id": "-",
+          "value": "---"
+        },
+        {
+          "id": "previous",
+          "value": "prec."
+        }
+      ]
+    },
+    {
+      "id": "cod-unit-formats@en",
+      "entries": [
+        {
+          "id": "-",
+          "value": "---"
+        },
+        {
+          "id": "infolio",
+          "value": "in-folio"
+        },
+        {
+          "id": "in4",
+          "value": "in-4°"
+        },
+        {
+          "id": "in8",
+          "value": "in-8°"
+        },
+        {
+          "id": "in16",
+          "value": "in-16°"
+        },
+        {
+          "id": "other",
+          "value": "altro"
+        }
+      ]
+    },
+    {
+      "id": "cod-unit-materials@en",
+      "entries": [
+        {
+          "id": "parchment",
+          "value": "membr."
+        },
+        {
+          "id": "paper",
+          "value": "cart."
+        },
+        {
+          "id": "mix",
+          "value": "misto"
+        }
+      ]
+    },
+    {
+      "id": "cod-unit-states@en",
+      "entries": [
+        {
+          "id": "s0",
+          "value": "---"
+        },
+        {
+          "id": "s1",
+          "value": "ottimo"
+        },
+        {
+          "id": "s2",
+          "value": "buono"
+        },
+        {
+          "id": "s3",
+          "value": "discreto"
+        },
+        {
+          "id": "s4",
+          "value": "precario"
+        },
+        {
+          "id": "s5",
+          "value": "pessimo"
+        }
+      ]
+    },
+    {
+      "id": "decorated-count-ids@en",
+      "entries": [
+        {
+          "id": "rr",
+          "value": "righe"
+        },
+        {
+          "id": "ll",
+          "value": "linee"
+        }
+      ]
+    },
+    {
+      "id": "doc-reference-types@en",
+      "entries": [
+        {
+          "id": "-",
+          "value": "---"
+        },
+        {
+          "id": "biblio",
+          "value": "bibliography"
+        },
+        {
+          "id": "cite",
+          "value": "citation"
+        },
+        {
+          "id": "ms",
+          "value": "manuscript"
+        },
+        {
+          "id": "arch",
+          "value": "archive doc."
+        }
+      ]
+    },
+    {
+      "id": "physical-size-units@en",
+      "entries": [
+        {
+          "id": "cm",
+          "value": "cm"
+        },
+        {
+          "id": "mm",
+          "value": "mm"
+        }
+      ]
+    },
+    {
+      "id": "pin-link-settings@en",
+      "entries": [
+        {
+          "id": "switch-mode",
+          "value": "true"
+        }
+      ]
+    }
+  ],
+  "seed": {
+    "options": {
+      "seed": 1,
+      "users": [ "zeus" ],
+      "partRoles": [],
+      "fragmentRoles": []
+    },
+    "partSeeders": [
+      {
+        "id": "seed.it.vedph.codicology.bindings"
+      },
+      {
+        "id": "seed.it.vedph.codicology.contents"
+      },
+      {
+        "id": "seed.it.vedph.codicology.decorations"
+      },
+      {
+        "id": "seed.it.vedph.codicology.edits"
+      },
+      {
+        "id": "seed.it.vedph.codicology.hands"
+      },
+      {
+        "id": "seed.it.vedph.codicology.layouts"
+      },
+      {
+        "id": "seed.it.vedph.codicology.location-ranges"
+      },
+      {
+        "id": "seed.it.vedph.codicology.material-dsc"
+      },
+      {
+        "id": "seed.it.vedph.codicology.shelfmarks"
+      },
+      {
+        "id": "seed.it.vedph.codicology.sheet-labels"
+      },
+      {
+        "id": "seed.it.vedph.codicology.watermarks"
+      }
+    ],
+    "fragmentSeeders": []
+  },
+  "settings": {
+    "it.vedph.codicology.shelfmarks": {
+      "cityFromLibPattern": "\\((.+)\\)$"
+    },
+    "it.vedph.codicology.decorations": {
+      "hideArtists": true
+    }
+  }
+}

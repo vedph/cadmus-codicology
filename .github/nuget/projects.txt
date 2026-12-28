@@ -1,0 +1,7 @@
+# Projects to publish, one path per line, relative to the repository root.
+# List dependencies first: each project comes after those it depends on.
+# Only the projects listed here are ever packed. Lines with # are comments.
+
+Cadmus.Codicology.Parts/Cadmus.Codicology.Parts.csproj
+Cadmus.Seed.Codicology.Parts/Cadmus.Seed.Codicology.Parts.csproj
+Cadmus.Codicology.Services/Cadmus.Codicology.Services.csproj
